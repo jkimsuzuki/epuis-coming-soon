@@ -5,8 +5,8 @@ Self-hosted, so the page makes no requests to other sites.
 | File | Font | Notes |
 |---|---|---|
 | `cormorant-garamond-italic-latin.woff2` | Cormorant Garamond 400 italic | Google Fonts, Latin subset |
-| `shippori-mincho-400-subset.woff2` | Shippori Mincho 400 | only the characters of the short line |
-| `shippori-mincho-600-subset.woff2` | Shippori Mincho 600 | only the characters of the heading |
+| `shippori-mincho-400-subset.woff2` | Shippori Mincho 400 | only the Japanese characters on the page |
+| `shippori-mincho-600-subset.woff2` | Shippori Mincho 600 | only the Japanese characters on the page |
 
 Both families are under the SIL Open Font License 1.1
 (https://openfontlicense.org), which allows self-hosting.
