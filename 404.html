@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>épuis &amp; co.</title>
+    <script>
+      // Any old link (e.g. the BASE shop's /items/…) goes to the home page.
+      // On the github.io preview the site lives under /epuis-coming-soon/.
+      (function () {
+        var home = /\.github\.io$/.test(location.hostname) ? '/epuis-coming-soon/' : '/';
+        location.replace(home);
+      })();
+    </script>
+    <noscript><meta http-equiv="refresh" content="0; url=/"></noscript>
+    <link rel="canonical" href="https://epuis.design/">
+    <style>
+      body { margin: 0; padding: 48px 18px; background: #cfc6b6; color: #2a2620; font-family: serif; text-align: center; }
+      a { color: #7a3420; }
+    </style>
+  </head>
+  <body>
+    <p><a href="/">épuis &amp; co. のトップページへ · Go to the home page</a></p>
+  </body>
+</html>
