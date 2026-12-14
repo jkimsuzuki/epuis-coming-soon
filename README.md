@@ -14,6 +14,6 @@ password link and form, for epuis.design on GitHub Pages.
 - `CNAME`: `epuis.design` (GitHub Pages custom domain).
 
 No scripts on the page, no trackers, no cookies, no requests to other sites.
-The text is the renewal wording (2026-12-14), which differs from the theme's
+The text is the renewal wording (2026-12-14) plus the opening-date line, which differs from the theme's
 password page. If the Japanese text changes, remake the Shippori Mincho
 subsets (see `assets/fonts/README.md`).
